@@ -1,0 +1,15 @@
+.git
+.gitignore
+*.md
+docs/
+.idea/
+*.iml
+*.ipr
+*.iws
+backend/target/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+*.log
+.DS_Store
+Thumbs.db
